@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    padding: 20px;
+}
+
+#main {
+    width: 100vw;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#column_1 {
+    width: 50vw;
+    padding: 20px;
+}
+
+#column_2 {
+    width: 50vw;
+    padding: 20px;
+}
+
+#footer {
+    padding: 20px;
+}
+
+@media (max-width: 640px) {
+
+    #main {
+        display: block;
+    }
+
+    #column_1 {
+        width: 100vw;
+    }
+
+    #column_2 {
+        width: 100vw;
+    }
+
